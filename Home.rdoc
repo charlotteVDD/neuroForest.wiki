@@ -1,0 +1,27 @@
+Analyse des nouvelles données : 
+sachant que les fichiers .jason ont été un peu modifié par rapport à ceux de l'année dernière: 
+Voici les modifications apportées au fichiers :
+- Le fichier JSON contient le type de partie dans son nom, j'y ai ajouté soit _first, _uniform ou _patchy (Ex: data0_uniform.json).
+- Frédéric a rajouté dans le projet un fichier terrain.json avec des informations sur terrain (les coordonnées de nombreux points).
+- J'ai rajouté dans le JSON des parties patchy un champs Positionsblob avec la position du centre de chaque patch.
+Dans le png sur la configuration patchy, les cercles rouges qui représentent les patchs, ce qui permettrait dans un script python de savoir si le joueur est oui ou non dans un patch. Le rayon utilisé pour un patch est 20
+
+
+
+# Extraire les paramètres basiques pour chacune des 3 parties : cf script Preprocessing_parameters.ipynb
+les données sont ici : https://drive.google.com/drive/folders/1VIhIPrHeXw5ejbYIF6PAEOkYQdBioewm?usp=sharing
+
+## Performance et trajectoire
+1. nombre total de champignons ramassés 
+2. distance totale parcourue
+3. diamètre
+4. envelope convexe
+
+## complexité de la trajectoire
+1. courbure moyenne
+2. modèle de diffusion, ou caractère aléatoire de la trajectoire
+
+## Paramètre des stratégies de maximisation de gain
+1. volatilité de la trajectoire
+2. distance par rapport à la stratégie gloutonne
+
